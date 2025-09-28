@@ -1,0 +1,28 @@
+{
+  "title": "Our Media Gallery",
+  "breadcrumb": ["Home", "Media", "Gallery"],
+  "heroImage": "/images/gallery-banner.jpg",
+  
+  "images": [
+    {"title": "Sports Event Highlights", "image": "/images/media/gallery/children-sports1.jpg"},
+    {"title": "Hostel and Childrens","image": "/images/media/gallery/children-studies6.jpg"},
+    {"title": "Childrens with Ustaad", "image": "/images/media/gallery/children-studies7.jpg"},
+    {"title": "Children Studying in Classroom","image": "/images/media/gallery/childrens-studies1.jpg"},
+    {"title": "Awards and Certificates", "image": "/images/media/gallery/childrens-awards2.jpg"},
+    {"title": "Children Studying in Classroom","image": "/images/media/gallery/children-class-school.jpeg"}
+
+  ],
+
+  "videos": [
+    {
+      "title": "Learning with Passion",
+      "type": "online",
+      "videoUrl": "https://www.youtube.com/embed/xVsqjCntVM4?start=36"
+    },
+    {
+      "title": "CFT Project",
+      "type": "local",
+      "videoUrl": "/images/media/videos/CFTVideo.mp4"
+    }
+  ]
+}

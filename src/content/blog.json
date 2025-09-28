@@ -1,0 +1,22 @@
+{
+    "posts": [
+      {
+        "title": "The Journey of Camel Foundation",
+        "slug": "journey-of-camel-foundation",
+        "image": "/images/blog1.jpg",
+        "excerpt": "Learn how Camel Foundation started and its inspiring journey to support communities globally."
+      },
+      {
+        "title": "Upcoming Charity Events in 2025",
+        "slug": "upcoming-charity-events-2025",
+        "image": "/images/blog2.jpg",
+        "excerpt": "Mark your calendar for the exciting charity events we have planned for 2025."
+      },
+      {
+        "title": "Empowering Through Education",
+        "slug": "empowering-through-education",
+        "image": "/images/blog3.jpg",
+        "excerpt": "How education programs by Camel Foundation are transforming lives."
+      }
+    ]
+  }

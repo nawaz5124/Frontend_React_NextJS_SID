@@ -1,0 +1,31 @@
+{
+    "title": "Get in Touch",
+    "items": [
+      {
+        "title": "Our Community",
+        "description": "We work hard in engaging community by grass root contact and by monthly community events for families across multiple cities in England, Scotland and Wales.",
+        "image": "/images/community.jpg",
+        "buttons": [
+          {
+            "label": "Read More",
+            "link": "/donate"
+          }
+        ]
+      },
+      {
+        "title": "Join Our Team",
+        "description": "Community building work is not the responsibility of few individuals. It can be achieved by joining hands. Camel foundation is not asking for just donations but your active participation and sharing responsibility.",
+        "image": "/images/join-team.jpg",
+        "buttons": [
+          {
+            "label": "Join Now",
+            "link": "/donate"
+          },
+          {
+            "label": "Read More",
+            "link": "/donate"
+          }
+        ]
+      }
+    ]
+  }

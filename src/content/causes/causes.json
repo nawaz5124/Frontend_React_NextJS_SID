@@ -1,0 +1,47 @@
+{
+  "title": "Our Causes",
+  "breadcrumb": {
+    "home": "Home",
+    "current": "Our Causes"
+  },
+
+  "causes": [
+    {
+      "title": "CARE Initiative",
+      "subtitle": "(Camel All Round Education Centres)",
+      "description": "A Residential Hostel is a facility that provides safe shelter and all resources for an all-round education under one roof for children who would like to pursue education to become responsible and respectable citizens within a society. These children would otherwise be deprived of such provisions due to poverty, broken families, or lack of an educative atmosphere at home.",
+      "image": "/images/causes/sponsor-child.jpg",
+      "slug": "care-initiative",
+      "button": {
+        "label": "Read More",
+        "link": "/causes/care-initiative"
+      }
+    },
+    {
+      "title": "CIEP Initiative",
+      "subtitle": "(Camel Institutions Excellence Programme)",
+      "description": "We work towards establishing institutions of excellence including schools, pre-university colleges, and degree colleges with state-of-the-art libraries and sports facilities. These institutions aim to provide services to the local community irrespective of religion, caste, or ethnicity. With 5.5-acres of prime land in Northern Karnataka (Dharwad) for setting up a world-class high school (CBSE) and degree college, we plan to establish a deemed university, professional institutes of learning, and modern residential hostels throughout India.",
+      "image": "/images/causes/education.jpg",
+      "slug": "ciep-initiative",
+      "button": {
+        "label": "Read More",
+        "link": "/causes/ciep-initiative"
+      }
+    }
+  ],
+
+  "mission": {
+    "title": "Our Mission",
+    "description": "We remain focused on our mission of community building by establishing institutes of learning (schools, colleges, residential hostels) that focus on imparting holistic education. We believe Taleem and Tarbiyah are the cornerstones that help produce resilient, grounded, balanced, and accomplished children embedded with strong ethical and moral values. We believe that community-building work is not complete until the poor and vulnerable are honored and given equal opportunities to excel."
+  },
+
+  "donate": {
+    "title": "Join Us in Making a Difference",
+    "description": "Your support can change lives. Join us in our mission to provide education, shelter, and resources to those in need. Together, we can create a brighter future.",
+    "image": "/images/causes/donate.jpg",
+    "button": {
+      "label": "Donate Now",
+      "link": "/donate"
+    }
+  }
+}

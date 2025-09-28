@@ -1,0 +1,63 @@
+{
+  "hero": {
+    "title": "Bring The Change",
+    "subtitle": "Support all-around development of a child",
+    "image": "/images/home-hero.jpg",
+    "cta_primary": {
+      "label": "Donate Now",
+      "link": "/donate"
+    },
+    "cta_secondary": {
+      "label": "Learn More",
+      "link": "/about"
+    }
+  },
+  "cta_section": {
+    "text": "Who is he that will loan to Allah a beautiful loan, which Allah will double unto his credit and multiply many times?",
+    "reference": "(Quran 2:245)",
+    "image": "/images/cta-image.jpg",
+    "button": {
+      "label": "Donate Now",
+      "link": "/donate"
+    }
+  },
+  "causes": {
+    "title": "Our Causes",
+    "items": [
+      {
+        "title": "Appeal to sponsor a child for complete CARE programme",
+        "description": "Join us to help provide poor and vulnerable children with equal opportunities to transform their lives.",
+        "image": "/images/causes/sponsor-child.jpg",
+        "button": {
+          "label": "Read More",
+          "link": "/causes/sponsor-child"
+        }
+      },
+      {
+        "title": "Appeal to build education institution",
+        "description": "Establishing institutions is a key for sustained intellectual and all-round growth of a community.",
+        "image": "/images/causes/education.jpg",
+        "button": {
+          "label": "Read More",
+          "link": "/causes/build-education"
+        }
+      }
+    ]
+  },
+  "mission": {
+    "title": "Our Mission",
+    "description": "We remain focused on our mission of community building by establishing institutes of learning (schools, colleges, residential hotels) that focus on imparting holistic education. We believe Taleem and Tarbiyah are the cornerstones that help produce resilient, grounded, balanced and accomplished children embedded with strong ethical and moral values. We believe that community building work is not complete until poor and vulnerable are honored and given equal opportunities to excel."
+  },
+  "featured_projects": [
+    {
+      "title": "Clean Water Initiative",
+      "description": "Providing access to clean and safe drinking water in rural areas.",
+      "image": "/images/projects/water.jpg"
+    },
+    {
+      "title": "Education for All",
+      "description": "Ensuring children in underprivileged communities have access to quality education.",
+      "image": "/images/projects/education.jpg"
+    }
+  ]
+}

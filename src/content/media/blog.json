@@ -1,0 +1,61 @@
+{
+    "title": "Our Latest Blogs",
+    "breadcrumb": ["Home", "Media", "Blog"],
+    "heroImage": "/images/blog-banner.jpeg",
+    "posts": [
+      {
+        "title": "Dream Big, Achieve Bigger",
+        "excerpt": "Children in our care are taught to dream — and then given every opportunity to achieve more than they imagined. With skilled teachers, nurturing environments, and global exposure, we’re planting seeds of ambition and watching young minds bloom into greatness....",
+        "link": "/media/blog/impact-of-education-1",
+        "content": "Thank you for your interest! The full blog post is currently being prepared and will be available soon. Stay tuned as we continue to share inspiring stories, impactful updates, and the journey of change at Camel Foundation.",
+        "slug": "impact-of-education-1",  
+        "image": "/images/media/blog/causes-hero.jpeg"
+
+      },
+      {
+        "title": "Strong minds build strong futures",
+        "excerpt": "At Camel Foundation, we believe education is not just about grades — it’s about grit. Our holistic approach nurtures the emotional and mental strength of each child, preparing them to thrive in life, not just in school. Discover how resilience is becoming our most powerful teaching tool....",
+        "link": "/media/blog/impact-of-education-2",
+        "content": "Thank you for your interest! The full blog post is currently being prepared and will be available soon. Stay tuned as we continue to share inspiring stories, impactful updates, and the journey of change at Camel Foundation.",
+        "slug": "impact-of-education-2",  
+        "image": "/images/media/blog/children-sports3.jpg"
+
+      },
+      {
+        "title": "One educated child can uplift an entire village",
+        "excerpt": "When we educate a child, we uplift a community. Our institutions don’t just teach — they transform. Through values-based learning, mentorship, and leadership building, we’re shaping changemakers who give back to the very communities they came from....",
+        "link": "/media/blog/impact-of-education-3",
+        "content": "Thank you for your interest! The full blog post is currently being prepared and will be available soon. Stay tuned as we continue to share inspiring stories, impactful updates, and the journey of change at Camel Foundation.",
+       "slug": "impact-of-education-3",  
+        "image": "/images/media/blog/childrens-sports10.jpg"
+
+      },      {
+        "title": "Dreams are not limited by postcode",
+        "excerpt": "Children in our care are taught to dream — and then given every opportunity to achieve more than they imagined. With skilled teachers, nurturing environments, and global exposure, we’re planting seeds of ambition and watching young minds bloom into greatness....",
+        "link": "/media/blog/impact-of-education-5",
+        "content": "Full content of the blog post goes here...",
+        "slug": "impact-of-education-5",  
+        "image": "/images/media/blog/childrens-sports13.jpg"
+
+      },
+      {
+        "title": "Beyond Education - The Spirit of Community",
+        "excerpt": "Education is just the beginning. At Camel Foundation, we foster a strong sense of community among our students. Through shared experiences, cultural values, and collective growth, we shape children who care for others as much as they care for their own futures....",
+        "link": "/media/blog/impact-of-education",
+        "content": "Full content of the blog post goes here...",
+        "slug": "impact-of-education",  
+        "image": "/images/media/blog/childresn-speech2.jpg"
+
+      },
+      {
+        "title": "Empowering Every Child to Shine",
+        "excerpt": "Each certificate, each smile, tells a story of hope and hard work. We celebrate the small wins and nurture the big dreams. At Camel Foundation, every child is encouraged to believe in their worth and push boundaries beyond expectations....",
+        "link": "/media/blog/impact-of-education-6",
+        "content": "Full content of the blog post goes here...",
+        "slug": "impact-of-education-6",  
+        "image": "/images/media/blog/childrens-awards1.jpg"
+
+      }
+
+    ]
+  }

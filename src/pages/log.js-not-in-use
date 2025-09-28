@@ -1,0 +1,32 @@
+import fs from "fs";
+import path from "path";
+
+export default function handler(req, res) {
+    if (req.method !== "POST") {
+        return res.status(405).json({ error: "Method Not Allowed" });
+    }
+
+    const { level, message } = req.body;
+
+    if (!level || !message) {
+        return res.status(400).json({ error: "Missing log level or message" });
+    }
+
+    const logDir = path.join(process.cwd(), "logs");
+    const logFile = path.join(logDir, "frontend.log");
+
+    if (!fs.existsSync(logDir)) {
+        fs.mkdirSync(logDir, { recursive: true });
+    }
+
+    const logEntry = `${new Date().toISOString()} [${level.toUpperCase()}]: ${message}\n`;
+
+    fs.appendFile(logFile, logEntry, "utf8", (err) => {
+        if (err) {
+            console.error("❌ Failed to write log:", err);
+            return res.status(500).json({ error: "Failed to write log" });
+        }
+    });
+
+    return res.status(200).json({ success: true, message: "Log written" });
+}

@@ -1,0 +1,16 @@
+{
+    "hero": {
+      "home": "/images/home-hero.jpg",
+      "about": "/images/about-hero.jpg",
+      "contact": "/images/contact-banner.jpg",
+      "causes": "/images/causes-hero.jpeg"
+    },
+    "sections": {
+      "donate": "/images/donate-section.jpg",
+      "events": "/images/events-section.jpg"
+    },
+    "team": {
+      "member1": "/images/team/member1.jpg",
+      "member2": "/images/team/member2.jpg"
+    }
+  }

@@ -1,0 +1,26 @@
+{
+    "title": "Get Involved",
+    "cards": [
+      {
+        "id": "01",
+        "title": "Join Us in Making a Difference: Support Our Fundraising Campaign",
+        "button_text": "Raise Fund",
+        "link": "/donate",
+        "background": "bg-orange-500"
+      },
+      {
+        "id": "02",
+        "title": "Be the Catalyst for Change: Donate Today and Make a Difference",
+        "button_text": "Donate Now",
+        "link": "/donate",
+        "background": "bg-green-500"
+      },
+      {
+        "id": "03",
+        "title": "Join Our Mission: Volunteer and Be the Change",
+        "button_text": "Become a Volunteer",
+        "link": "/volunteer",
+        "background": "bg-blue-500"
+      }
+    ]
+  }
